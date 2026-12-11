@@ -23,7 +23,6 @@
 	<link rel="stylesheet" href="stylesheets/layout.css">
     <link rel="stylesheet" href="stylesheets/flexslider.css">
     <link rel="stylesheet" href="stylesheets/mystyle.css">
-    <link rel="stylesheet" href="stylesheets/mystyle.css">
     
     <!-- CSS
   ================================================== -->
@@ -45,16 +44,12 @@
   <script>
     function show()
     {
-      a1 = s1.value
-      a2 = s2.value
-      a3 = s3.value
-      document.getElementById("t1").innerHTML = "你的帳號是" + a1 +"，你的密碼是"+ a2 +"，你的生日是"+ a3
-
+      a1 = c1.value
+      document.getElementById("t1").style.backgroundColor = a1
 
     }
 
   </script>
-
 </head>
 <body class="wrap">
 
@@ -136,11 +131,10 @@
       <p>
         調色盤
         <hr>
-        <input type="color" onchange="show()" id="c1">
+        <input id="c1" onchange="show()" type="color">
         <br>
         <label class="p1" id="t1">吉星高照</label>
       </p>
-      
         </div>
 
 		</div><!-- container -->
